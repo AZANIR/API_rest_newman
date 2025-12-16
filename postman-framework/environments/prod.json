@@ -1,0 +1,38 @@
+{
+  "id": "prod-environment",
+  "name": "Production Environment",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://petstore.swagger.io/v2",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_url",
+      "value": "https://petstore.swagger.io/v2",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "protocol",
+      "value": "https",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "host",
+      "value": "petstore.swagger.io",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_key",
+      "value": "prod-api-key-here",
+      "type": "secret",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
+

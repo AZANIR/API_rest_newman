@@ -1,0 +1,30 @@
+{
+  "name": "api-rest-newman",
+  "version": "1.0.0",
+  "description": "Навчальні матеріали та фреймворки для тестування API з Postman та Newman",
+  "scripts": {
+    "install:newman": "cd newman-framework && npm install",
+    "test:newman": "cd newman-framework && npm test",
+    "test:newman:html": "cd newman-framework && npm run test:html",
+    "test:newman:allure": "cd newman-framework && npm run test:allure"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "postman",
+    "newman",
+    "rest",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-allure": "^3.4.3",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "dev-environment",
+  "name": "Development Environment",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://dev-api.example.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_url",
+      "value": "https://dev-api.example.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "protocol",
+      "value": "https",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "host",
+      "value": "dev-api.example.com",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_key",
+      "value": "dev-api-key-here",
+      "type": "secret",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
+
